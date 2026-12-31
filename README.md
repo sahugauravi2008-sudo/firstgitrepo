@@ -7,7 +7,11 @@ CLONE : cloning a repository in our local machine
 
 CHANGE DIRECTORY : open a specific project folder
         cd <repository name> 
+        cd ..          (to get out of specific folder)
 
+LS -A : lists all file & folders in your current directory
+        ls -a
+        
 CLEAR : clear terminal
         clear
 
@@ -29,4 +33,20 @@ COMMIT : it is record of change
 
 PUSH : upload local repo(git or local software) content to remote repo
        (github)
-       git push origin main
+        git push origin main
+
+mkdir: create a new folder
+        mkdir <folder>
+        mkdir <folder1> <folder2> <folder3>(create multiple folder)
+
+init : create a new it repository in current directory. It create hidden .git folder that track your project history.
+        git init
+
+git remote add origin : connects your local Git repository to a remote repository (like GitHub or GitLab).
+        git remote add origin <link>
+
+Verify the connection to make sure it was added properly :
+        git remote -v
+
+BRANCH : to check branch
+        git branch
