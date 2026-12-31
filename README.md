@@ -48,5 +48,15 @@ git remote add origin : connects your local Git repository to a remote repositor
 Verify the connection to make sure it was added properly :
         git remote -v
 
-BRANCH : to check branch
+
+BRANCH COMMANDS:
+        1. to check branch
         git branch
+        2.to rename branch
+        git branch -M main
+        3. to navigate 
+        git checkout <branch name>
+        4. to create new branch 
+        git checkout -b <new branch name>
+        5. to delete branch
+        git branch -d <branch name>
