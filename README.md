@@ -26,3 +26,7 @@ ADD : it move changes from your working directory into staging area so
 
 COMMIT : it is record of change
         git commit -m"some message"
+
+PUSH : upload local repo(git or local software) content to remote repo
+       (github)
+       git push origin main
